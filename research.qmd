@@ -4,9 +4,9 @@ title: "Research"
 
 ## Working papers
 
-- Deep martingale option pricing for volatility model calibration (to be presented at the 34th Annual PBFEAM and 20th NYCU International Conferences, Dec. 2026.)
-- Asymptotic behavior of minimum VaR/CVaR portfolio under elliptical distributions (submitted to possible publication)
-- Importance sampling and large deviations for VaR/CVaR Estimation (Supported by NSTC Grant No. 115-2813-C-007-108-H)
+- **Deep Martingale Measure for Volatility Model Calibration** (presented at the joint 34th Annual PBFEAM Conference and 20th NYCU International Finance Conference on December 11, 2026)
+- **Asymptotic Behavior of Minimum VaR/CVaR Portfolios Under Elliptical Distributions** (submitted to possible publication)
+- **Large Deviation Results on VaR and CVaR Estimation with Importance Sampling** (Supported by NSTC Grant No. 115-2813-C-007-108-H)
 
 ## Projects
 

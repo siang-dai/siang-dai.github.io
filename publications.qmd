@@ -8,4 +8,4 @@ title: "Publications"
 
 ## Conference
 
-<!-- 1. **Siang-Dai** (2025). “Report or chapter title.” Publisher or institution. -->
+1. **Siang Dai** and Chuan-Hsiang Han. “Deep Martingale Measure for Volatility Model Calibration.” Presented at the 34th Annual Conference on Pacific Basin Finance, Economics, Accounting, and Management (PBFEAM), held jointly with the 20th NYCU International Finance Conference. National Yang Ming Chiao Tung University, Hsinchu, Taiwan, December 11, 2026.
