@@ -4,14 +4,14 @@ title: "Research"
 
 ## Working papers
 
-- **S. Dai** and C.-H. Han. “Asymptotic Behavior of Minimum VaR/CVaR Portfolios Under Elliptical Distributions.” Submitted for possible publication.
+1. **S. Dai** and C.-H. Han. “Asymptotic Behavior of Minimum VaR/CVaR Portfolios Under Elliptical Distributions.” Submitted for possible publication.
 
-- **S. Dai**. “Large Deviation Results on VaR and CVaR Estimation with Importance Sampling.” Supported by NSTC Grant No. 115-2813-C-007-108-H. Advised by Prof. Chuan-Hsiang Han.
+2. **S. Dai**. “Large Deviation Results on VaR and CVaR Estimation with Importance Sampling.” Supported by NSTC Grant No. 115-2813-C-007-108-H. Advised by Prof. Chuan-Hsiang Han.
 
-- **S. Dai** and C.-H. Han. “Deep Martingale Measure for Volatility Model Calibration.”
+3. **S. Dai** and C.-H. Han. “Deep Martingale Measure for Volatility Model Calibration.”
 
 ## Projects
 
-- Entropic Value-at-Risk: Deep Learning and Importance Sampling for the Dual Problem
-- Efficient Importance Sampling (EIS) for Multivariate Student-t Distribution via Auxiliary Distributions
-- Large Deviation Based Portfolio Optimization
+1. Entropic Value-at-Risk: Deep Learning and Importance Sampling for the Dual Problem
+2. Efficient Importance Sampling (EIS) for Multivariate Student-t Distribution via Auxiliary Distributions
+3. Large Deviation Based Portfolio Optimization
