@@ -2,10 +2,10 @@
 title: "Publications"
 ---
 
-## Conference
-
-1. **S. Dai** and C.-H. Han. “Deep Martingale Measure for Volatility Model Calibration.” Presented at the joint 34th Annual PBFEAM and 20th NYCU International Conferences, Hsinchu, Taiwan, December 11, 2026.
-
 ## Journal articles
 
 <!-- 1. **Siang-Dai**, Coauthor (2026). “Article title.” *Journal Name*. [DOI](#) · [PDF](#) · [Code](#) -->
+
+## Conference
+
+1. **S. Dai** and C.-H. Han. “Deep Martingale Measure for Volatility Model Calibration.” Presented at the joint 34th Annual PBFEAM and 20th NYCU International Conferences, Hsinchu, Taiwan, December 11, 2026.
