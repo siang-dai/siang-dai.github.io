@@ -5,6 +5,7 @@ about:
   template: trestles
   image: images/證件照.JPG
   image-shape: round
+  image-width: min(15em, 60vw)
   links:
     - icon: envelope
       text: Email
