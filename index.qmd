@@ -28,15 +28,9 @@ about:
 
 ## Education
 
-**National Tsing Hua University**, Hsinchu, Taiwan
-
-- Admitted to the master’s program in Quantitative Finance, with an expected duration of two years.
-- B.B.A. in Quantitative Finance · September 2022–present
+- Master’s program in Quantitative Finance, NTHU (admitted) · 2 years expected
+- B.B.A. in Quantitative Finance, NTHU · Sep 2022–present
 
 ## Experience
 
-**Quantitative Trading Intern, Yuanta Securities**\
-Taipei, Taiwan · February–June 2026
-
-- Studied market microstructure using tick data from Taiwan index futures.
-- Built a Barra-style multifactor risk model for Taiwanese equities using CMoney data.
+- Quantitative Trading Intern, Yuanta Securities · Feb–Jun 2026
