@@ -28,9 +28,9 @@ about:
 
 ## Education
 
-- Master’s program in Quantitative Finance, NTHU (admitted) · 2 years expected
-- B.B.A. in Quantitative Finance, NTHU · Sep 2022–present
+- Master’s program in Quantitative Finance, NTHU (admitted, 2 years expected)
+- B.B.A. in Quantitative Finance, NTHU (Sep 2022–present)
 
 ## Experience
 
-- Quantitative Trading Intern, Yuanta Securities · Feb–Jun 2026
+- Quantitative Trading Intern, Yuanta Securities (Feb–Jun 2026)
